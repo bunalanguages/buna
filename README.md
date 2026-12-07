@@ -16,7 +16,7 @@ Buna es una app para aprender idiomas en Android basada en una idea sencilla: un
 - **Roadmap / Camino** – see your progress level by level (A1, A2, B1) in blocks of words.
 - **Read aloud / Lectura en voz alta** – hear words and sentences with your phone's voice.
 - **Streaks and achievements / Rachas y logros** – stay motivated every day.
-- **Private / Privado** – no account, no ads and no data sent anywhere: your progress stays on your phone.
+- **Optional account / Cuenta opcional** – sign in with Google to back up your progress, or use the app without an account. / Entra con Google para guardar tu progreso, o usa la app sin cuenta.
 
 ## Languages / Idiomas
 
@@ -25,9 +25,9 @@ Buna es una app para aprender idiomas en Android basada en una idea sencilla: un
 
 ## Privacy / Privacidad
 
-Buna has no accounts and does not collect or share data. See the [Privacy Policy](./) (Spanish and English).
+Buna works without an account. If you sign in with Google, your email, name, photo and progress are stored to restore it. The app shows Google AdMob ads (not with Premium). We do not sell your data. See the [Privacy Policy](https://bunalanguages.github.io/buna/#en) (Spanish and English).
 
-Buna no tiene cuentas y no recoge ni comparte datos. Consulta la [Política de privacidad](./) (español e inglés).
+Buna funciona sin cuenta. Si entras con Google, se guardan tu correo, nombre, foto y progreso para recuperarlo. La app muestra anuncios de Google AdMob (no con Premium). No vendemos tus datos. Consulta la [Política de privacidad](https://bunalanguages.github.io/buna/#es) (español e inglés).
 
 ## Contact / Contacto
 
